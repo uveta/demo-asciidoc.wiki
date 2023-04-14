@@ -40,7 +40,7 @@ Another [url](https://www.google.com) example.
 
 ### Images
 
-    image::images/sunset.jpg[]
+    image::sunset.jpg[]
 
 ![sunset](images/sunset.jpg)
 
@@ -127,12 +127,12 @@ app.Run();
 
 ## Context
 
-![diagram c4 context](diagram-c4-context.svg)
+![diagram c4 context](images/diagram-c4-context.svg)
 
 ## Container
 
-![diagram c4 container](diagram-c4-container.svg)
+![diagram c4 container](images/diagram-c4-container.svg)
 
 ## Deployment
 
-![diagram c4 deployment](diagram-c4-deployment.svg)
+![diagram c4 deployment](images/diagram-c4-deployment.svg)
