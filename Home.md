@@ -28,13 +28,13 @@ Another [url](https://www.google.com) example.
 
 ### Checklist
 
-1.  \[\*\] Checklist
+  - ✓ Checklist
 
-2.  \[x\] also checked
+  - ✓ also checked
 
-3.  \[ \] not checked
+  - ❏ not checked
 
-4.  normal list item
+  - normal list item
 
 ## Media
 
